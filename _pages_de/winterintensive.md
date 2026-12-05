@@ -10,6 +10,20 @@ Fotocredits: He Shao Hui
 
 <div class="named-anchor" id="winterintensive"></div>
 
+#### **WINTER-INTENSIVE 2027: 8.-11.2. und 15.-18.2.2027**\
+\
+Zwei Wochen lang jeweils vier Abende gemeinsam loslassen, spüren, bewegen, mit dir selbst und anderen in Kontakt kommen und tanzen. Die beiden Wochen bilden eine Einheit mit unterschiedlichem Schwerpunkt, können gemeinsam aber auch getrennt besucht werden.
+
+**Woche 1: Mo - Do 8.- 11.2.2027**
+**RELEASZ Tanztraining**
+mit maRia Probst (und Christian Apschner)
+
+**Woche 2: Mo - Do 15.- 18.2.2027**\
+**Contact Improvisation** \
+open level, mit Christian Apschner (und maRia Probst)
+
+Text 2027 in Bearbeitung
+
 #### **WINTER-INTENSIVE 2026: 9.-12.2. und 16.-19.2.2026**
 
 \
