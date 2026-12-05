@@ -60,7 +60,9 @@ Stornobedingungen: Bis drei Tage vor Beginn der Intensive wird der volle Betrag 
 
 **Teilnahmeempfehlungen**: Du möchtest Basics des Zeitgenössischen Tanzes und der Contact Improvisation kennenlernen oder vertiefen und bringst einen forschenden Geist und Offenheit, dich auf Körperkontakt  einzulassen, mit. Achtsamkeit und ein Grundausmaß an Sensitivität für den eigenen Körper und die Grenzen anderer sind für dich selbstverständlich. Bewegungsvorerfahrung aller Art ist von Vorteil.
 
-
+BODY WISDOM I: Phasen mit Körperkontakt mit geringer Gewichtsübertragung (Contact Light)\
+BODY WISDOM I: Körperkontakt mit Gewichtsübertragung als Hauptfokus\
+Beide Wochen laden zum Spüren und Loslassen ein. Phasenweise werden wir aber auch tanzend ins Schwitzen kommen.
 
  
 
