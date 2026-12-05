@@ -29,10 +29,10 @@ Ob mit oder ohne Vorerfahrung – hier bist du richtig!
 
 <div class="imglink"><a target="_blank" href="https://www.youtube.com/embed/kp3DqzN1Ldo"><img src="/assets/uploads/video_vorschau_rollingpoint.png" alt="" /><div>rollingpoint-Video</div></a></div>
 
-### **[WINTER-INTENSIVE 2027: 8.-11.2. und 15.-18.2.2027](/winterintensive)**
+### **WINTER-INTENSIVE 2027: 8.-11.2. und 15.-18.2.2027**
 
-[[[**Woche 1: Mo-Do 8.- 11.2.2027** **BODY WISDOM I - RELEASZ Tanztraining**\
-**Woche 2: Mo-Do 15.- 18.2.2027BODY WISDOM II - Contact Improvisation**](/winterintensive)](/winterintensive)](/winterintensive)
+[[[[**Woche 1: Mo-Do 8.- 11.2.2027** **BODY WISDOM I - RELEASZ Tanztraining**\
+**Woche 2: Mo-Do 15.- 18.2.2027BODY WISDOM II - Contact Improvisation**](/winterintensive)](/winterintensive)](/winterintensive)](/winterintensive)
 
 ### **KURSE WINTERSEMESTER 2026/27**
 
