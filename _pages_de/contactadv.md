@@ -8,7 +8,7 @@ language: de
 Foto: Laurent Ziegler
 
 > **Contact  Improvisation int/adv mit Christian Apschner:**\
-> **Kursstart Wintersemester Mi 23.9.2026**
+> **Kursstart Sommersemester Mi 24.2.2027**
 
 #### **“When Movement feels like Flying” Contact Improvisation - intermediate/advanced**
 
@@ -17,7 +17,7 @@ mit **Christian Apschner**\
 Turnsaal VS Einsiedlergasse 7, 1050 Wien
 
 Fortlaufende Trainingsgruppe\
-Für Tänzer*innen mit guten Vorerfahrungen ist die Teilnahme auch an einzelnen Terminen und 5er-Blocks möglich.
+Für Tänzer*innen mit Vorkenntnisssen ist die Teilnahme auch an einzelnen Terminen und 5er-Blocks möglich. Einstieg jederzeit möglich.
 
 Du bist schon gut vertraut mit Contact Basics und möchtest dein Bewegungsspektrum erweitern und verfeinern sowie gezielt Kraft, Koordination, Beweglichkeit und Körperreflexe trainieren? Dann werde Teil unserer motivierten Trainingsgruppe! 
 
