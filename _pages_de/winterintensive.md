@@ -29,7 +29,7 @@ jeweils  18.15 - 20.30h
 
 ***Text in Bearbeitung:***
 
-**BODY WISDOM - Developmental Movement Patterns**
+**BODY WISDOM - Developmental Movements**
 
 Wie entsteht Bewegung? Wie finden wir vom Liegen ins Rollen, vom Kriechen ins Aufrichten, vom Sich-Abstützen ins Balancieren und Tanzen?
 
