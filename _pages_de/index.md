@@ -29,7 +29,9 @@ Ob mit oder ohne Vorerfahrung – hier bist du richtig!
 
 <div class="imglink"><a target="_blank" href="https://www.youtube.com/embed/kp3DqzN1Ldo"><img src="/assets/uploads/video_vorschau_rollingpoint.png" alt="" /><div>rollingpoint-Video</div></a></div>
 
-### **Bei einzelnen Kursen ist der Einstieg noch möglich, bitte gerne anfragen :-)**
+### **WINTER-INTENSIVE 2027: 8.-11.2. und 15.-18.2.2027**\
+**Woche 1: Mo-Do 8.- 11.2.2027** **BODY WISDOM I - RELEASZ Tanztraining**\
+**Woche 2: Mo-Do 15.- 18.2.2027BODY WISDOM II - Contact Improvisation**
 
 ### **KURSE WINTERSEMESTER 2026/27**
 
@@ -41,8 +43,6 @@ Ob mit oder ohne Vorerfahrung – hier bist du richtig!
 **open level - mit maRia Probst**\
 **Mo 21.9.2026- 25.1.2027, 18.30 - 20.20 (ca.15x)**\
 **Turnsaal VS Gilgegasse 12, 1090 Wien**
-
-
 
 **[Di Contact Improvisation Jam ](/jams)**(kein Kurs, keine Anmeldung erforderlich)\
 **Di 15.9.2026 - 26.1.2027, 18.00 – 20.30**\
