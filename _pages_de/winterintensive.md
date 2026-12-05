@@ -10,7 +10,7 @@ Fotocredits: He Shao Hui
 
 <div class="named-anchor" id="winterintensive"></div>
 
-**WINTER-INTENSIVE 2027: 8.-11.2. und 15.-18.2.2027**\
+**WINTER-INTENSIVE 2027 "BODY WISDOM": 8.-11.2. und 15.-18.2.2027**\
 \
 Zwei Wochen lang jeweils vier Abende gemeinsam loslassen, spüren, bewegen, spielerisch Kraft entwickeln, mit dir selbst und anderen in Kontakt kommen und tanzen. Die beiden Wochen bilden eine Einheit mit unterschiedlichem Schwerpunkt, können gemeinsam aber auch getrennt besucht werden.
 
@@ -22,7 +22,21 @@ mit maRia Probst (und Christian Apschner)
 **Contact Improvisation** \
 open level, mit Christian Apschner (und maRia Probst)
 
-Text 2027 in Bearbeitung
+Text in Bearbeitung:
+
+**BODY WISDOM: Contact Improvisation und Developmental Movement Patterns**
+
+Wie entsteht Bewegung? Wie finden wir vom Liegen ins Rollen, vom Kriechen ins Aufrichten, vom Sich-Abstützen ins Balancieren und Tanzen?
+
+In dieser Intensive wenden wir uns den grundlegenden Bewegungsmustern unserer evolutionären/frühkindlichen Bewegungsentwicklung zu. Wir erforschen ihre Qualitäten und Dynamiken und entdecken, wie sie uns als Quelle für natürliche Bewegungsfreude, Orientierung, Präsenz und Kreativität zur Verfügung stehen.
+
+Ausgehend von diesen elementaren Bewegungsprinzipien öffnen wir einen Erfahrungsraum, in dem wir Gewicht abgeben und aufnehmen, uns tragen lassen, Halt finden, uns verbinden und wieder lösen können.
+
+In der Contact Improvisation begegnen uns diese Muster auf neue Weise: im Dialog mit dem Boden, im Kontakt mit anderen Körpern und im gemeinsamen Spiel mit Gewicht, Schwerkraft und Momentum.
+
+Eine Intensive zum Forschen, Spüren und Entdecken – und dazu, Bewegung immer wieder neu entstehen zu lassen.
+
+Die Developmental Movement Patterns führen uns zu den grundlegenden Wurzeln menschlicher Bewegung. Sie verweisen auf elementare Bewegungs- und Organisationsprinzipien, die sowohl in unserer frühkindlichen Entwicklung als auch in der evolutionären Geschichte des Lebens verankert sind. Vom ersten Pulsieren und Ausdehnen über die Verbindung von Körperzentrum und Peripherie bis hin zur Entwicklung von Körperachse, Seitendifferenzierung und diagonaler Koordination entfalten sich grundlegende Möglichkeiten, mit uns selbst, der Schwerkraft und unserer Umwelt in Beziehung zu treten. Diese frühen Bewegungsorganisationen bilden ein Fundament unseres späteren Bewegungsrepertoires. Sie bleiben lebenslang wirksam und können immer wieder neu erforscht, differenziert und erweitert werden. In der Verbindung mit Contact Improvisation öffnen sie einen Zugang zu einer ursprünglichen und zugleich immer wieder neu entstehenden Bewegungsintelligenz.
 
 #### **WINTER-INTENSIVE 2026: 9.-12.2. und 16.-19.2.2026**
 
