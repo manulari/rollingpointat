@@ -29,6 +29,11 @@ Ob mit oder ohne Vorerfahrung – hier bist du richtig!
 
 <div class="imglink"><a target="_blank" href="https://www.youtube.com/embed/kp3DqzN1Ldo"><img src="/assets/uploads/video_vorschau_rollingpoint.png" alt="" /><div>rollingpoint-Video</div></a></div>
 
+### **WOCHENEND WORKSHOP** 12.+13.12.2026
+
+**[RELEASZ Tanztraining & Body Discoveries / Fülle und Form
+mit maRia Probst](/WS2)**
+
 ### **WINTER-INTENSIVE 2027: 8.-11.2. und 15.-18.2.2027**
 
 [**Woche 1: Mo-Do 8.- 11.2.2027** **BODY WISDOM I - RELEASZ Tanztraining**\
@@ -37,8 +42,6 @@ Ob mit oder ohne Vorerfahrung – hier bist du richtig!
 #### **KURSSTART SOMMERSEMESTER 22.- 25.2.2027**
 
 ### **KURSE WINTERSEMESTER 2026/27**
-
-
 
 **[Mo RELEASZ Tanztraining: ](/releasze)**[Zeitgenössischer Tanz / CI-light / Somatisches Lernen](/releasze) \
 **ausgebucht**\
