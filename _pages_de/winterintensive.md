@@ -28,7 +28,7 @@ open level, mit Christian Apschner (und maRia Probst)
 
 Wie entsteht Bewegung? Wie finden wir vom Liegen ins Rollen, vom Kriechen ins Aufrichten, vom Sich-Abstützen ins Balancieren und Tanzen?
 
-In dieser Intensive wenden wir uns den grundlegenden Bewegungsmustern unserer evolutionären und frühkindlichen Bewegungsentwicklung zu. Wir erforschen ihre Qualitäten und Dynamiken und entdecken, wie sie uns als Quelle für natürliche Bewegungsfreude, Orientierung, Präsenz und Kreativität zur Verfügung stehen.
+In dieser Intensive wenden wir uns den grundlegenden Bewegungsmustern unserer evolutionären und frühkindlichen Bewegungsentwicklung zu. Wir erforschen ihre Qualitäten und Dynamiken und entdecken, wie sie uns als Quelle für natürliche Bewegungsfreude, Orientierung, Leichtigkeit, Präsenz und Kreativität zur Verfügung stehen.
 
 Ausgehend von diesen elementaren Bewegungsprinzipien öffnen wir einen Erfahrungsraum, in dem wir Gewicht abgeben und aufnehmen, uns tragen lassen, Halt finden, uns verbinden und wieder lösen können.
 
@@ -58,9 +58,11 @@ IBAN: AT54 3200 0000 1701 2717, BIC: RLNWATWW, Verein rollingpoint, einzahlen.
 
 Stornobedingungen: Bis drei Tage vor Beginn der Intensive wird der volle Betrag abzüglich einer Bearbeitungsgebühr von € 10,- rückerstattet. Danach keine Stornomöglichkeit. Es kann aber eine Ersatzperson nominiert werden. Im Falle von Erkrankung kann eine Gutschrift für einen späteren Kurs erteilt werden.
 
+**Teilnahmeempfehlungen**: Du möchtest Basics des Zeitgenössischen Tanzes und der Contact Improvisation kennenlernen oder vertiefen und bringst einen forschenden Geist und Offenheit, dich auf Körperkontakt  einzulassen, mit. Achtsamkeit und ein Grundausmaß an Sensitivität für den eigenen Körper und die Grenzen anderer sind für dich selbstverständlich. Bewegungsvorerfahrung aller Art ist von Vorteil.
 
 
 
+ 
 
 #### **WINTER-INTENSIVE 2026: 9.-12.2. und 16.-19.2.2026**
 
