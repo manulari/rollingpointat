@@ -4,7 +4,7 @@ title: Christian Apschner
 ---
 ![](/assets/uploads/700_7881.jpg)
 
-Ursprünglich als Umweltexperte ausgebildet entschied sich Christian sein Leben immer mehr dem Tanz und der Bewegung zuzuwenden. Im Laufe seiner nunmehrmehr als 25-jährigen Praxis mit **Contact Improvisation, zeitgenössischen Tanztechniken und Körperarbeit**, begann er sich mehr und mehr für die ganzheitlichen Aspekte somatischen Lernens zu interessieren.\
+Ursprünglich als Umweltexperte ausgebildet entschied sich Christian sein Leben immer mehr dem Tanz und der Bewegung zuzuwenden. Im Laufe seiner nun mehr als 25-jährigen Praxis mit **Contact Improvisation, zeitgenössischen Tanztechniken und Körperarbeit**, begann er sich mehr und mehr für die ganzheitlichen Aspekte somatischen Lernens zu interessieren.\
 \
 Er lernte von Nancy Stark Smith, Daniel Lepkoff, Randy Warshaw, Andrew Harwood, Kirstie Simson, Barbara Mahler, Frey Faust, David Zambrano und vielen anderen bedeutenden Pädagog_innen und verfügt über fundierte Kenntnisse in zahlreichen zeitgenössischen Tanz- und Körperarbeitstechniken.\
 \
