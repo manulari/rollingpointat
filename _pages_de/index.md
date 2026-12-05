@@ -32,7 +32,7 @@ Ob mit oder ohne Vorerfahrung – hier bist du richtig!
 ### **WINTER-INTENSIVE 2027: 8.-11.2. und 15.-18.2.2027**
 
 [**Woche 1: Mo-Do 8.- 11.2.2027** **BODY WISDOM I - RELEASZ Tanztraining**\
-**Woche 2: Mo-Do 15.- 18.2.2027BODY WISDOM II - Contact Improvisation**](/winterintensive)
+**Woche 2: Mo-Do 15.- 18.2.2027 BODY WISDOM II - Contact Improvisation**](/winterintensive)
 
 ### **KURSE WINTERSEMESTER 2026/27**
 
