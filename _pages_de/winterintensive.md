@@ -56,13 +56,11 @@ Anmeldeformular: <https://forms.gle/D5bwoQwoeueLpRCw7>\
 oder per email:  ci.rollingpoint@gmail.com\
 maRia 0650 9510814, Christian 0650 8931081
 
-**Kostenbeitrag:** Eine Woche: € 104, Student*innen unter 28: € 76\
-Beide Wochen: € 180, Studentinnen unter 28: € 132\
-Sonstige Ermäßigungen auf Anfrage
-
-Die Reservierung eines Kursplatzes erfolgt durch Überweisung des Kostenbetrages.\
+**Kostenbeitrag:** Eine Woche: € 104, Studierende unter 28: € 76\
+Beide Wochen: € 180, Studierende unter 28: € 132\
+Sonstige Ermäßigungen auf Anfrage\
 Bitte den Kostenbeitrag vorab auf unser Konto\
-IBAN: AT54 3200 0000 1701 2717, BIC: RLNWATWW, Verein rollingpoint, einzahlen. 
+IBAN: AT54 3200 0000 1701 2717, BIC: RLNWATWW, Verein rollingpoint, einzahlen und dein Platz ist für dich reserviert.
 
 Stornobedingungen: Bis drei Tage vor Beginn der Intensive wird der volle Betrag abzüglich einer Bearbeitungsgebühr von € 10,- rückerstattet. Danach keine Stornomöglichkeit. Es kann aber eine Ersatzperson nominiert werden. Im Falle von Erkrankung kann eine Gutschrift für einen späteren Kurs erteilt werden.
 
