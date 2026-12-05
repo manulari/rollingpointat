@@ -34,9 +34,11 @@ Ob mit oder ohne Vorerfahrung – hier bist du richtig!
 [**Woche 1: Mo-Do 8.- 11.2.2027** **BODY WISDOM I - RELEASZ Tanztraining**\
 **Woche 2: Mo-Do 15.- 18.2.2027 BODY WISDOM II - Contact Improvisation**](/winterintensive)
 
+#### **KURSSTART SOMMERSEMESTER 22.- 25.2.2027**
+
 ### **KURSE WINTERSEMESTER 2026/27**
 
-**(KURSSTART SOMMERSEMESTER 22.- 25.9.2027)**
+
 
 **[Mo RELEASZ Tanztraining: ](/releasze)**[Zeitgenössischer Tanz / CI-light / Somatisches Lernen](/releasze) \
 **ausgebucht**\
