@@ -35,7 +35,7 @@ Ob mit oder ohne Vorerfahrung – hier bist du richtig!
 
 ### **KURSE WINTERSEMESTER 2026/27**
 
-**KURSSTART 21.- 24.9.2026**
+**(KURSSTART SOMMERSEMESTER 22.- 25.9.2027)**
 
 **[Mo RELEASZ Tanztraining: ](/releasze)**[Zeitgenössischer Tanz / CI-light / Somatisches Lernen](/releasze) \
 **ausgebucht**
