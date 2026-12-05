@@ -14,17 +14,17 @@ Fotocredits: He Shao Hui
 \
 Zwei Wochen lang jeweils vier Abende gemeinsam loslassen, spüren, bewegen, spielerisch Kraft entwickeln, mit dir selbst und anderen in Kontakt kommen und tanzen. Die beiden Wochen bilden eine Einheit mit unterschiedlichem Schwerpunkt, können gemeinsam aber auch getrennt besucht werden.
 
-**Woche 1: Mo - Do 8.- 11.2.2027**
-**RELEASZ Tanztraining**
+**Woche 1: Mo-Do 8.- 11.2.2027**
+**BODY WISDOM I - RELEASZ Tanztraining**
 mit maRia Probst (und Christian Apschner)
 
-**Woche 2: Mo - Do 15.- 18.2.2027**\
-**Contact Improvisation** \
-open level, mit Christian Apschner (und maRia Probst)
+**Woche 2: Mo-Do 15.- 18.2.2027**\
+**BODY WISDOM II - Contact Improvisation** \
+mit Christian Apschner (und maRia Probst)
 
 ***Text in Bearbeitung:***
 
-**BODY WISDOM: Contact Improvisation und Developmental Movement Patterns**
+**BODY WISDOM: RELEASZ Tanztraining/Contact Improvisation und Developmental Movement Patterns**
 
 Wie entsteht Bewegung? Wie finden wir vom Liegen ins Rollen, vom Kriechen ins Aufrichten, vom Sich-Abstützen ins Balancieren und Tanzen?
 
