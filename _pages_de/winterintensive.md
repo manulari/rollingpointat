@@ -22,9 +22,14 @@ mit maRia Probst (und Christian Apschner)
 **BODY WISDOM II - Contact Improvisation** \
 mit Christian Apschner (und maRia Probst)
 
+**Ort und Zeit:**\
+Mo und Do (8.2., 11.2., 15.2., 18.2): Turnsaal Gilgegasse 12, 9. Bez.\
+Di und Mi (9.2., 10.2., 16.2, 17.2.): Turnsaal Einsiedlergasse 7, 5. Bez.\
+jeweils  18.15 - 20.30h
+
 ***Text in Bearbeitung:***
 
-**BODY WISDOM: RELEASZ Tanztraining/Contact Improvisation und Developmental Movement Patterns**
+**BODY WISDOM - Developmental Movement Patterns**
 
 Wie entsteht Bewegung? Wie finden wir vom Liegen ins Rollen, vom Kriechen ins Aufrichten, vom Sich-Abstützen ins Balancieren und Tanzen?
 
@@ -36,12 +41,15 @@ In der Contact Improvisation begegnen uns diese Muster auf neue Weise: im Dialog
 
 Eine Intensive zum Forschen, Spüren und Entdecken – und dazu, Bewegung immer wieder neu entstehen zu lassen.
 
-Die Developmental Movement Patterns führen uns zu den grundlegenden Wurzeln menschlicher Bewegung. Sie verweisen auf elementare Bewegungs- und Organisationsprinzipien, die sowohl in unserer frühkindlichen Entwicklung als auch in der evolutionären Geschichte des Lebens verankert sind. Vom ersten Pulsieren und Ausdehnen der Zelle über die Verbindung von Körperzentrum und Peripherie (navel radiation) bis hin zur Entwicklung von Körperachse, Seitendifferenzierung und diagonaler Koordination entfalten sich grundlegende Möglichkeiten, mit uns selbst, der Schwerkraft und unserer Umwelt in Beziehung zu treten. Diese frühen Bewegungsorganisationen bilden das Fundament unseres Bewegungsrepertoires. Sie bleiben lebenslang wirksam und können immer wieder neu erforscht, differenziert und erweitert werden. In der Verbindung mit Contact Improvisation öffnen sie einen Zugang zu einer ursprünglichen und zugleich immer wieder neu entstehenden Bewegungsintelligenz.
+Die Developmental Movement Patterns führen uns zu den grundlegenden Wurzeln menschlicher Bewegung. Sie verweisen auf elementare Bewegungs- und Organisationsprinzipien, die sowohl in unserer frühkindlichen Entwicklung als auch in der evolutionären Geschichte des Lebens verankert sind. Vom ersten Pulsieren und Ausdehnen der Zelle über die Verbindung von Körperzentrum und Peripherie (navel radiation) bis hin zur Entwicklung von Körperachse, Seitendifferenzierung (homologe Bewegungsmuster) und diagonaler Koordination (kontralaterale Bewegung) entfalten sich grundlegende Möglichkeiten, mit uns selbst, der Schwerkraft und unserer Umwelt in Beziehung zu treten. Diese frühen Bewegungsorganisationen bilden das Fundament unseres Bewegungsrepertoires. Sie bleiben lebenslang wirksam und können immer wieder neu erforscht, differenziert und erweitert werden. In der Verbindung mit Contact Improvisation öffnen sie einen Zugang zu einer ursprünglichen und zugleich immer wieder neu entstehenden Bewegungsintelligenz.
 
-**Ort und Zeit:**\
-Mo und Do (8.2., 11.2., 15.2., 18.2): Turnsaal Gilgegasse 12, 9. Bez.\
-Di und Mi (9.2., 10.2., 16.2, 17.2.): Turnsaal Einsiedlergasse 7, 5. Bez.\
-jeweils  18.15 - 20.30h
+
+
+**Teilnahmeempfehlungen**: Du möchtest Basics des Zeitgenössischen Tanzes und der Contact Improvisation kennenlernen oder vertiefen und bringst einen forschenden Geist und Offenheit, dich auf Körperkontakt  einzulassen, mit. Achtsamkeit und ein Grundausmaß an Sensitivität für den eigenen Körper und die Grenzen anderer sind für dich selbstverständlich. Bewegungsvorerfahrung aller Art ist von Vorteil.
+
+BODY WISDOM I: Phasen mit Körperkontakt mit geringer Gewichtsübertragung (Contact Light)\
+BODY WISDOM I: Körperkontakt mit Gewichtsübertragung als Hauptfokus\
+Beide Wochen laden zum Spüren und Loslassen ein. Phasenweise werden wir aber auch tanzend ins Schwitzen kommen.
 
 **Anmeldung:**\
 Anmeldeformular: <https://forms.gle/D5bwoQwoeueLpRCw7>\
@@ -58,13 +66,7 @@ IBAN: AT54 3200 0000 1701 2717, BIC: RLNWATWW, Verein rollingpoint, einzahlen.
 
 Stornobedingungen: Bis drei Tage vor Beginn der Intensive wird der volle Betrag abzüglich einer Bearbeitungsgebühr von € 10,- rückerstattet. Danach keine Stornomöglichkeit. Es kann aber eine Ersatzperson nominiert werden. Im Falle von Erkrankung kann eine Gutschrift für einen späteren Kurs erteilt werden.
 
-**Teilnahmeempfehlungen**: Du möchtest Basics des Zeitgenössischen Tanzes und der Contact Improvisation kennenlernen oder vertiefen und bringst einen forschenden Geist und Offenheit, dich auf Körperkontakt  einzulassen, mit. Achtsamkeit und ein Grundausmaß an Sensitivität für den eigenen Körper und die Grenzen anderer sind für dich selbstverständlich. Bewegungsvorerfahrung aller Art ist von Vorteil.
 
-BODY WISDOM I: Phasen mit Körperkontakt mit geringer Gewichtsübertragung (Contact Light)\
-BODY WISDOM I: Körperkontakt mit Gewichtsübertragung als Hauptfokus\
-Beide Wochen laden zum Spüren und Loslassen ein. Phasenweise werden wir aber auch tanzend ins Schwitzen kommen.
-
- 
 
 #### **WINTER-INTENSIVE 2026: 9.-12.2. und 16.-19.2.2026**
 
