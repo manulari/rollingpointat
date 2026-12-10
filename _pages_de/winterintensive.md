@@ -27,8 +27,6 @@ Mo und Do (8.2., 11.2., 15.2., 18.2): Turnsaal Gilgegasse 12, 9. Bez.\
 Di und Mi (9.2., 10.2., 16.2, 17.2.): Turnsaal Einsiedlergasse 7, 5. Bez.\
 jeweils  18.15 - 20.30h
 
-***Text in Bearbeitung:***
-
 **BODY WISDOM - Developmental Movements**
 
 Wie entsteht Bewegung? Wie finden wir vom Liegen ins Rollen, vom Kriechen ins Aufrichten, vom Sich-Abstützen ins Balancieren und Tanzen?
