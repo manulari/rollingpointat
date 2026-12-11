@@ -7,6 +7,15 @@ other_lang: ""
 
 Foto: Ines Ingerle
 
+> #### **Weihnachts- MUSIK Fokus-Jam 22.12.2026**
+>
+> Meditative und tanzbare Ambient-Musik mit elektonischen Musikinstrumenten von Christian\
+> Schwebende Klangflächen\
+> Open level, offen für alle Tanzenden, freie Spende\
+> 18.00-20.30, Turnsaal VS Einsiedlergasse 7. 1050 Wien
+>
+>
+
 **What happens in a Contact Jam?** <https://www.youtube.com/watch?v=u9AhpFxfEfs>
 
 Unsere Jams sind Orte für fokussiertes Contact Improvisation-Tanzen. Wir achten darauf, einen gemeinsamen Raum zu halten, in dem sich alle sicher fühlen und erwarten von den Teilnehmenden erste CI-Kurserfahrungen im Sinne eines Grundverständnisses für die CI. Hinweise zur Sicherheit in den rollingpoint-Jams siehe weiter unten im Text.
@@ -20,8 +29,6 @@ Ausgewählte Musik und Sound-Scapes in der 2.Hälfte der Jams.
 
 **Kostenbeitrag auf Spendenbasis: Jam einzeln € 8 - 12, Semesterbeitrag: € 100 - 150**
 
-#### **Erste Jam nach Sommerpause am 15.9.2026**
-
 ### **JAM-SPECIALS - LETS CREATE ART TOGETHER:**
 
 #### **Open Level Jams und  Beginner Intros**
@@ -29,7 +36,12 @@ Ausgewählte Musik und Sound-Scapes in der 2.Hälfte der Jams.
 Beginner welcome!\
 **13.10.und 24.11.2026, 26.1.2027**\
 Für alle Beginner*innen bieten wir eine einstündige Einführung in die Welt der Contact Improvisations-Jams im Zeitraum 17.30 - 18.30 an.\
-Kostenbeitrag CI-Intro plus Jam 15 -25€
+Kostenbeitrag CI-Intro plus Jam 15 -25€\
+\
+**Weihnachts- MUSIK Fokus-Jam 22.12.2026**\
+Meditative und tanzbare Ambient-Musik mit elektronischen Musikinstrumenten von Christian\
+Open level, offen für alle Tanzenden, freie Spende\
+18.00-20.30, Turnsaal VS Einsiedlergasse 7. 1050 Wien
 
 - - -
 
