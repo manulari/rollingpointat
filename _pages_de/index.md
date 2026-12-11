@@ -36,7 +36,7 @@ mit maRia Probst](/WS2)**
 
 ### **Weihnachts- MUSIK Fokus-Jam 22.12.2026**
 
-Meditative und tanzbare Ambient-Musik mit elektonischen Musikinstrumenten von Christian\
+Meditative und tanzbare Ambient-Musik mit elektronischen Musikinstrumenten von Christian\
 Open level, offen für alle Tanzenden, freie Spende\
 18.00-20.30, Turnsaal VS Einsiedlergasse 7. 1050 Wien\
 <https://rollingpoint.at/jams>
