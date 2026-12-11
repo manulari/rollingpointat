@@ -34,6 +34,12 @@ Ob mit oder ohne Vorerfahrung – hier bist du richtig!
 **[RELEASZ Tanztraining & Body Discoveries / Fülle und Form
 mit maRia Probst](/WS2)**
 
+### **Weihnachts- MUSIK Fokus-Jam 22.12.2027**
+
+Meditave und tanzbare Ambient-Musik mit elektonischen Musikinstrumenten von Christian\
+Open level, offen für alle Tanzenden\
+18.00-20.30, Turnsaal VS Einsiedlergasse 7. 1050 Wien
+
 ### **WINTER-INTENSIVE 2027: 8.-11.2. und 15.-18.2.2027**
 
 [**Woche 1: Mo-Do 8.- 11.2.2027** **BODY WISDOM I - RELEASZ Tanztraining**\
