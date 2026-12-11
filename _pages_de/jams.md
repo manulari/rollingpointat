@@ -13,7 +13,7 @@ Foto: Ines Ingerle
 > Deep Listening, Schwebende Klangflächen, Improvisation und Minimal-Rhythmuspatterns\
 > Wir kreieren einen gemeinsamen Raum, in dem es sowohl möglich ist, Contact Improvisation oder für sich alleine zu tanzen oder einfach auch nur zuzuhören.\
 > Open level, offen für alle Tanzenden, freie Spende\
-> 18.00-20.30, Turnsaal VS Einsiedlergasse 7. 1050 Wien
+> 18.00-20.30, Turnsaal VS Einsiedlergasse 7. 1050 Wien (Turnsaal im 1.Stock)
 
 **What happens in a Contact Jam?** <https://www.youtube.com/watch?v=u9AhpFxfEfs>
 
